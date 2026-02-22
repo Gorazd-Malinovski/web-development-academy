@@ -1,0 +1,67 @@
+<div id="container">
+
+    <div id="header">
+
+        <div id="description">
+
+            <h3>Hello, {{loggedUser?.username | titlecase}}👋</h3>
+
+            <h4>Course Dashboard</h4>
+
+        </div>
+
+        <button (click)="onClick()" id="logout">Logout</button>
+
+    </div>
+
+    <div id="stats">
+
+        <span class="stat">
+
+            <span class="number">{{totalCourses()}}</span>
+
+            <span class="name"> Registered </span>
+
+        </span>
+
+        <span class="stat">
+
+            <span class="number">{{ongoingCourses()}}</span>
+
+            <span class="name"> In progress </span>
+
+        </span>
+
+        <span class="stat">
+
+            <span class="number">{{completedCourses()}}</span>
+
+            <span class="name"> Completed </span>
+
+        </span>
+
+    </div>
+
+    <ul *ngIf="loggedUser" id="list">
+
+        <li *ngFor="let course of courses">
+
+            <a class="data" [completed]="isCompleted(course.id)">
+                    
+                <span class="title">{{course.title}}</span>
+                    
+                <span class="level">{{course.level}}</span>
+
+            </a>
+
+            <button (click)="complete(course.id)" class="options" title="Mark as complete">✅</button>
+            
+            <button (click)="remove(course.id)" class="options" title="Remove course">🗑️</button>
+
+        </li>
+
+        <div *ngIf="!courses.length" id="info"> There are no courses registered. </div>
+    
+    </ul>
+
+</div>

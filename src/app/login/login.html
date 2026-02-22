@@ -1,0 +1,26 @@
+<div id="content">
+
+    <div id="login">
+
+        <form #input="ngForm" (ngSubmit)="submit(input)">
+        
+            <h2>🔐 Login</h2>
+
+            <input type="text" [(ngModel)]="username" placeholder="Username" name="username" required>
+            <input type="password" [(ngModel)]="password" placeholder="Password" name="password" required>
+
+            <button type="submit" [disabled]="input.invalid">Login</button>
+
+        </form>
+
+        <div id="register">
+
+            <a routerLink="/register">Don't have an account? Sign up here!</a>
+
+        </div>
+
+    </div>
+
+    <div *ngIf="showToast" id="toast"> Incorrect credentials </div>
+
+</div>

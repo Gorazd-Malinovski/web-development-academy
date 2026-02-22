@@ -1,0 +1,156 @@
+#content {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+#login {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    max-width:400px;
+    width:100%;
+    margin:auto;
+    margin-top:100px;
+    border-radius:10px;
+    padding:20px 40px 40px;
+    background:linear-gradient(90deg,lightsteelblue 0%,powderblue 50%,aliceblue 100%);
+    box-shadow:0px 8px 20px lightcyan;
+    transition:transform 0.5s ease;
+}
+
+#login:hover {
+    transform:scale(1.02);
+}
+
+form {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+h2 {
+    opacity:0.8;
+    font-size:25px;
+    text-shadow:1px 2px 4px whitesmoke;
+}
+
+input {
+    margin:10px;
+    padding:10px 3px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:transform 0.3s ease;
+    width:250px;
+}
+
+input:hover {
+    transform:scale(1.02);
+}
+
+button {
+    margin:20px;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    background-color:whitesmoke;
+    cursor:pointer;
+    transition:background-color 0.3s ease,transform 0.5s ease;
+}
+
+button:hover {
+    background-color:aliceblue;
+    transform:scale(1.05);
+}
+
+#register {
+    margin-top:20px;
+}
+
+a {
+    font-size:13px;
+    opacity:0.6;
+    cursor:pointer;
+    text-decoration:none;
+    color:darkslategray;
+}
+
+a:focus {
+    color:inherit;
+}
+
+#toast {
+    position:fixed;
+    bottom:30px;
+    border-radius:5px;
+    background-color:lightpink;
+    padding:10px;
+    animation:toast 0.5s ease;
+}
+
+@media(max-width:768px) {
+
+    #login {
+        max-width:350px;
+    }
+
+    h2 {
+        font-size:22px;
+    }
+
+    input {
+        margin:8px;
+        padding:8px 3px;
+        width:230px;
+    }
+    
+    button {
+        margin:18px;
+        padding:8px;
+    }
+
+    a {
+        font-size:11px;
+    }
+}
+
+@media(max-width:600px) {
+
+    #login {
+        max-width:300px;
+    }
+
+    h2 {
+        font-size:18px;
+    }
+
+    input {
+        margin:6px;
+        padding:6px 3px;
+        width:200px;
+    }
+
+    button {
+        margin:16px;
+        padding:6px;
+    }
+
+    a {
+        font-size:9px;
+    }
+}
+
+@keyframes toast {
+
+    from {
+        bottom:0px;
+    }
+
+    to {
+        bottom:30px;
+    }
+}

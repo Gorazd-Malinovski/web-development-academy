@@ -1,0 +1,31 @@
+<div id="container">
+
+    <div id="controls">
+
+        <input type="text" placeholder="Search course" (input)="searchCourse($event.target.value)">
+        
+        <div>
+            <button (click)="sortTitle()">Title ▲▼</button>
+
+            <button (click)="sortLevel()">Level ▲▼</button>
+        </div>
+
+    </div>
+
+    <ul id="list">
+
+        <li *ngFor="let course of filtered">
+            
+            <a class="data" [routerLink]="['/courses',course.id]">
+                
+                <span class="title">{{course.title}}</span>
+                
+                <span class="level">{{course.level}}</span>
+
+            </a>
+            
+        </li>
+
+    </ul>
+
+</div>

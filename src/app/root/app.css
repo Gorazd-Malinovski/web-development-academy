@@ -1,0 +1,60 @@
+#hero {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    max-width:100%;
+    margin:auto;
+    border:1px solid gray;
+    border-radius:5px;
+    background:linear-gradient(180deg,royalblue,darkslateblue,midnightblue);
+    color:whitesmoke;
+    padding:20px;
+}
+
+h1 {
+    margin:15px;
+    font-size:45px;
+    font-weight:600;
+    text-shadow:1px 2px 4px lightgray;
+    cursor:pointer;
+}
+
+p {
+    margin-top:5px;
+    font-size:18px;
+    text-shadow:1px 2px 4px lightgray;
+}
+
+@media(max-width:768px) {
+
+    h1 {
+        font-size:38px;
+    }
+
+    p {
+        font-size:15px;
+    }
+}
+
+@media(max-width:600px) {
+
+    h1 {
+        font-size:35px;
+    }
+
+    p {
+        font-size:12px;
+    }
+}
+
+@media(max-width:550px) {
+
+    h1 {
+        font-size:30px;
+    }
+
+    p {
+        font-size:10px;
+    }
+}

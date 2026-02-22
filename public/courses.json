@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "HTML & CSS Fundamentals",
+    "description": "Learn the essential building blocks of the web by mastering HTML5 for structuring content and CSS3 for styling and layout. This course covers semantic markup, modern layout techniques like Flexbox and Grid, responsive design principles, accessibility basics, and industry best practices for creating clean, maintainable, and user-friendly web pages.",
+    "duration": "4 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 2,
+    "title": "JavaScript & TypeScript Essentials",
+    "description": "Gain a strong foundation in JavaScript programming while also learning modern TypeScript features for writing safer and more scalable code. Topics include variables, functions, asynchronous programming, ES6+ syntax, type systems, interfaces, and practical examples for building reliable and maintainable web applications.",
+    "duration": "5 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 3,
+    "title": "Angular: From Zero to Hero",
+    "description": "Develop powerful and dynamic single-page applications using Angular. This course walks you through core concepts such as components, modules, services, dependency injection, routing, forms, HTTP communication, and state management, enabling you to build structured and scalable enterprise-grade applications.",
+    "duration": "6 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "id": 4,
+    "title": "Java Programming for Web Development",
+    "description": "Learn Java programming from the ground up with a strong focus on web development. The course covers object-oriented programming concepts, core Java APIs, exception handling, collections, and best practices, preparing you to build reliable and efficient backend applications.",
+    "duration": "5 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 5,
+    "title": "Spring Boot Masterclass",
+    "description": "Build production-ready backend services using Spring Boot. You will learn how to create RESTful APIs, integrate databases, implement security, handle configuration, and design microservices-based architectures suitable for scalable and maintainable enterprise applications.",
+    "duration": "6 weeks",
+    "level": "Advanced"
+  },
+  {
+    "id": 6,
+    "title": "Python for Web Development",
+    "description": "Get started with Python programming by learning its syntax, core data structures, control flow, and common libraries. The course focuses on how Python is used in backend web development, laying a solid foundation for frameworks and real-world server-side applications.",
+    "duration": "4 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 7,
+    "title": "Django Web Framework",
+    "description": "Learn how to build full-featured, secure, and scalable web applications using the Django framework. Topics include models, views, templates, URL routing, authentication, authorization, and best practices for rapid development and clean project structure.",
+    "duration": "5 weeks",
+    "level": "Advanced"
+  },
+  {
+    "id": 8,
+    "title": "Version Control with Git",
+    "description": "Understand the fundamentals of version control using Git. This course covers repositories, commits, branching, merging, conflict resolution, and collaborative workflows, helping you work effectively in teams and manage code changes professionally.",
+    "duration": "3 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 9,
+    "title": "Docker for Developers",
+    "description": "Learn how to containerize applications using Docker to ensure consistency across development and production environments. You will explore building images, managing containers, working with Docker Compose, and improving deployment workflows with containerization.",
+    "duration": "4 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "id": 10,
+    "title": "Kubernetes Essentials",
+    "description": "Discover how to deploy, manage, and scale containerized applications using Kubernetes. This course covers core concepts such as clusters, pods, deployments, services, configuration, scaling strategies, and basic monitoring for production environments.",
+    "duration": "5 weeks",
+    "level": "Advanced"
+  },
+  {
+    "id": 11,
+    "title": "React.js Fundamentals",
+    "description": "Learn the core concepts of React.js for building modern user interfaces. Topics include components, JSX, props, state management, hooks, and component lifecycle, enabling you to create fast, interactive, and reusable UI components.",
+    "duration": "4 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "id": 12,
+    "title": "Node.js & Express for Backend",
+    "description": "Build scalable and efficient server-side applications using Node.js and Express. This course covers RESTful API development, middleware, routing, error handling, authentication basics, and database integration for real-world backend systems.",
+    "duration": "5 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "id": 13,
+    "title": "Full-Stack Web Development with MERN",
+    "description": "Learn how to build complete full-stack web applications using the MERN stack. This course integrates MongoDB, Express, React, and Node.js, guiding you through frontend, backend, database design, and deployment from start to finish.",
+    "duration": "6 weeks",
+    "level": "Advanced"
+  },
+  {
+    "id": 14,
+    "title": "GraphQL for Modern Web Apps",
+    "description": "Learn how to design and implement flexible and efficient GraphQL APIs. The course covers schemas, queries, mutations, subscriptions, and best practices for optimizing data fetching and improving client-server communication.",
+    "duration": "4 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "id": 15,
+    "title": "Responsive Web Design with Bootstrap",
+    "description": "Master responsive web design techniques using the Bootstrap framework. Learn how to build mobile-first layouts, use grid systems, components, and utilities to create visually consistent and responsive web applications.",
+    "duration": "3 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 16,
+    "title": "TypeScript Advanced Patterns",
+    "description": "Take your TypeScript skills to the next level by exploring advanced language features. Topics include generics, decorators, advanced type inference, design patterns, and strategies for building large, type-safe, and maintainable applications.",
+    "duration": "4 weeks",
+    "level": "Advanced"
+  },
+  {
+    "id": 17,
+    "title": "REST API Design & Development",
+    "description": "Learn how to design, build, and document RESTful APIs following industry best practices. This course focuses on endpoint design, HTTP methods, status codes, versioning, security considerations, and performance optimization.",
+    "duration": "4 weeks",
+    "level": "Beginner"
+  },
+  {
+    "id": 18,
+    "title": "Testing & Debugging Web Applications",
+    "description": "Understand how to test and debug web applications effectively. The course covers unit testing, integration testing, end-to-end testing, debugging techniques, and popular tools like Jest, Cypress, and Postman.",
+    "duration": "3 weeks",
+    "level": "Advanced"
+  },
+  {
+    "id": 19,
+    "title": "Authentication & Authorization in Web Apps",
+    "description": "Learn how to implement secure authentication and authorization mechanisms in web applications. Topics include JWT, OAuth, session management, role-based access control, and best practices for protecting user data.",
+    "duration": "3 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "id": 20,
+    "title": "CI/CD for Web Developers",
+    "description": "Learn how to automate testing, building, and deployment using CI/CD pipelines. This course covers tools such as GitHub Actions and Jenkins, along with Docker-based workflows, to deliver production-ready applications efficiently.",
+    "duration": "4 weeks",
+    "level": "Advanced"
+  }
+]

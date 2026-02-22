@@ -1,0 +1,178 @@
+#content {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+#details {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    width:70%;
+    max-width:500px;
+    height:400px;
+    margin:auto;
+    margin-top:80px;
+    border:1px solid gray;
+    border-radius:10px;
+    background:linear-gradient(90deg,antiquewhite 0%,peachpuff 50%,navajowhite 100%);
+    transition:transform 0.5s ease;
+}
+
+#details:hover {
+    transform:scale(1.02);
+}
+
+#header {
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    font-size:15px;
+}
+
+#title {
+    font-weight:600;
+    text-shadow:1px 2px white;
+    margin:15px;
+}
+
+#level {
+    opacity:0.5;
+    margin-top:23px
+}
+
+#description {
+    text-shadow:1px 1px 2px lightgray;
+    text-align:justify;
+    font-size:17px;
+    margin:20px;
+    width:70%;
+}
+
+#duration {
+    opacity:0.4;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+#back {
+    text-decoration:none;
+    align-self:flex-start;
+    cursor:pointer;
+    color:inherit;
+    margin:10px;
+    font-size:15px;
+}
+
+#back:hover {
+    opacity:0.7;
+}
+
+#register {
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+}
+
+button {
+    border:none;
+    border-radius:10px;
+    padding:10px;
+    margin:15px;
+    cursor:pointer;
+    font-size:14px;
+    transition:background-color 0.3s ease,transform 0.5s ease;
+}
+
+button:hover {
+    background-color:whitesmoke;
+    transform:scale(1.05);
+}
+
+#toast1 {
+    position:fixed;
+    bottom:20px;
+    border-radius:10px;
+    background-color:lightgreen;
+    padding:10px;
+    animation:toast 0.5s ease;
+}
+
+#toast2 {
+    position:fixed;
+    bottom:20px;
+    border-radius:10px;
+    background-color:lightpink;
+    padding:10px;
+    animation:toast 0.5s ease;
+}
+
+@media(max-width:768px) {
+
+    #details {
+        width:450px;
+    }
+
+    #header {
+        font-size:13px;
+    }
+
+    #description {
+        font-size:16px;
+    }
+
+    #back {
+        font-size:14px;
+    }
+
+    button {
+        font-size:13px;
+    }
+
+    #duration {
+        font-size:15px;
+    }
+}
+
+@media(max-width:600px) {
+
+    #details {
+        width:400px;
+    }
+
+    #header {
+        font-size:11px;
+    }
+
+    #description {
+        font-size:15px;
+    }
+
+    #back {
+        font-size:13px;
+    }
+
+    button {
+        font-size:12px;
+    }
+
+    #duration {
+        font-size:15px;
+    }
+}
+
+@keyframes toast {
+
+    from {
+        bottom:0px;
+    }
+
+    to {
+        bottom:20px;
+    }
+}

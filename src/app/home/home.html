@@ -1,0 +1,22 @@
+<div id="container">
+    
+    <button (click)="previousSlide()"> ❮ </button>
+
+    <div *ngFor="let slide of slides; let i=index">
+
+        <div *ngIf="i===counter" [ngClass]="slide.class" id="slide">
+
+            <span id="title"> {{slide.title}} </span>
+            <span id="content"> {{slide.content}} </span>
+
+            <button *ngIf="slide.button" (click)="onClick()">
+                {{slide.button}}
+            </button>
+
+        </div>
+
+    </div>
+
+    <button (click)="nextSlide()"> ❯ </button>
+    
+</div>

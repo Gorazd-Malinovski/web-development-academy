@@ -1,0 +1,30 @@
+<div id="content">
+
+    <div id="details">
+
+        <a id="back" routerLink="/courses"> ❮ Back </a>
+
+        <div id="header">
+
+            <h2 id="title">{{course?.title}}</h2>
+
+            <h3 id="level">{{course?.level}}</h3>
+            
+        </div>
+
+        <p id="description">{{course?.description}}</p>
+
+        <div id="register">
+            
+            <button (click)="onClick()">Register course</button>
+
+            <h4 id="duration">{{course?.duration}}</h4>
+
+        </div>
+
+    </div>
+
+    <div *ngIf="showToast1" id="toast1">Course registered successfully!</div>
+    <div *ngIf="showToast2" id="toast2">Course is already registered!</div>
+
+</div>
